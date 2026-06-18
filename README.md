@@ -2,6 +2,26 @@
 
 An ATS-style resume scoring web app built with FastAPI. The project accepts a resume and a job description, extracts text from both files, detects relevant skills, compares the resume against the job description, calculates a match score, and returns improvement feedback.
 
+## Live Demo
+
+Frontend:
+
+```text
+https://ats-resume-parser-lsxv.onrender.com/app
+```
+
+API health check:
+
+```text
+https://ats-resume-parser-lsxv.onrender.com/
+```
+
+Swagger docs:
+
+```text
+https://ats-resume-parser-lsxv.onrender.com/docs
+```
+
 ## Features
 
 - Upload resume and job description files
@@ -238,7 +258,11 @@ Core backend is working:
 
 ## Deployment
 
-The app is ready for Render-style deployment.
+The app is deployed on Render:
+
+```text
+https://ats-resume-parser-lsxv.onrender.com/app
+```
 
 Start command:
 
