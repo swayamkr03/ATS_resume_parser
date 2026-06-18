@@ -12,6 +12,7 @@ const feedbackList = document.getElementById("feedbackList");
 
 function setStatus(text) {
     statusPill.textContent = text;
+    statusPill.className = `status-pill status-${text.toLowerCase()}`;
 }
 
 function renderTags(container, items) {
