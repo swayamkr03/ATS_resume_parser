@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS Resume Scorer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="shell">
+        <section class="workspace">
+            <div class="panel upload-panel">
+                <div class="title-row">
+                    <div>
+                        <p class="eyebrow">Resume JD Analyzer</p>
+                        <h1>ATS Resume Scorer</h1>
+                    </div>
+                    <span class="status-pill" id="statusPill">Ready</span>
+                </div>
+
+                <form id="scoreForm" class="upload-form">
+                    <label class="file-field">
+                        <span>Resume</span>
+                        <input type="file" id="resume" name="resume" accept=".pdf,.docx,.txt" required>
+                    </label>
+
+                    <label class="file-field">
+                        <span>Job Description</span>
+                        <input type="file" id="jobDescription" name="job_description" accept=".pdf,.docx,.txt" required>
+                    </label>
+
+                    <button type="submit" id="analyzeButton">Analyze Match</button>
+                </form>
+
+                <p class="hint">Supported formats: PDF, DOCX, TXT</p>
+                <p class="error" id="errorBox"></p>
+            </div>
+
+            <div class="panel score-panel">
+                <div class="score-ring">
+                    <span id="atsScore">--</span>
+                    <small>ATS Score</small>
+                </div>
+                <div class="score-breakdown">
+                    <div>
+                        <span id="skillScore">--</span>
+                        <small>Skill Match</small>
+                    </div>
+                    <div>
+                        <span id="keywordScore">--</span>
+                        <small>Keyword Similarity</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-grid">
+            <div class="panel">
+                <h2>Matched Skills</h2>
+                <div class="tag-list" id="matchedSkills"></div>
+            </div>
+
+            <div class="panel">
+                <h2>Missing Skills</h2>
+                <div class="tag-list missing" id="missingSkills"></div>
+            </div>
+
+            <div class="panel wide">
+                <h2>Feedback</h2>
+                <ul class="feedback-list" id="feedbackList"></ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/main.js"></script>
+</body>
+</html>
